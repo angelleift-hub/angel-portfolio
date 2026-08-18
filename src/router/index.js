@@ -1,6 +1,6 @@
 import {
   createRouter,
-  createWebHistory
+  createWebHashHistory
 } from 'vue-router'
 
 import HomeView from '@/views/HomeView.vue'
@@ -20,7 +20,7 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(
+  history: createWebHashHistory(
     import.meta.env.BASE_URL
   ),
   routes
