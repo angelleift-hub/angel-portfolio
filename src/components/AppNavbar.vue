@@ -16,7 +16,7 @@ const toggleMenu = () => {
   <header class="navbar">
     <div class="container navbar__inner">
       <RouterLink
-        to="/"
+        :to="{ path: '/', hash: '#home' }"
         class="navbar__brand"
         @click="closeMenu"
       >
@@ -30,27 +30,39 @@ const toggleMenu = () => {
       </RouterLink>
 
       <nav class="navbar__links">
-        <RouterLink to="/#home">
+        <RouterLink
+          :to="{ path: '/', hash: '#home' }"
+        >
           Home
         </RouterLink>
 
-        <RouterLink to="/#projects">
+        <RouterLink
+          :to="{ path: '/', hash: '#projects' }"
+        >
           Projects
         </RouterLink>
 
-        <RouterLink to="/#about">
+        <RouterLink
+          :to="{ path: '/', hash: '#about' }"
+        >
           About
         </RouterLink>
 
-        <RouterLink to="/#skills">
+        <RouterLink
+          :to="{ path: '/', hash: '#skills' }"
+        >
           Skills
         </RouterLink>
 
-        <RouterLink to="/#experience">
+        <RouterLink
+          :to="{ path: '/', hash: '#experience' }"
+        >
           Experience
         </RouterLink>
 
-        <RouterLink to="/#contact">
+        <RouterLink
+          :to="{ path: '/', hash: '#contact' }"
+        >
           Contact
         </RouterLink>
       </nav>
@@ -87,42 +99,42 @@ const toggleMenu = () => {
           class="navbar__mobile"
         >
           <RouterLink
-            to="/#home"
+            :to="{ path: '/', hash: '#home' }"
             @click="closeMenu"
           >
             Home
           </RouterLink>
 
           <RouterLink
-            to="/#projects"
+            :to="{ path: '/', hash: '#projects' }"
             @click="closeMenu"
           >
             Projects
           </RouterLink>
 
           <RouterLink
-            to="/#about"
+            :to="{ path: '/', hash: '#about' }"
             @click="closeMenu"
           >
             About
           </RouterLink>
 
           <RouterLink
-            to="/#skills"
+            :to="{ path: '/', hash: '#skills' }"
             @click="closeMenu"
           >
             Skills
           </RouterLink>
 
           <RouterLink
-            to="/#experience"
+            :to="{ path: '/', hash: '#experience' }"
             @click="closeMenu"
           >
             Experience
           </RouterLink>
 
           <RouterLink
-            to="/#contact"
+            :to="{ path: '/', hash: '#contact' }"
             @click="closeMenu"
           >
             Contact
