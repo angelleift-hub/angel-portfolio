@@ -1,4 +1,5 @@
 <script setup>
+const baseUrl = import.meta.env.BASE_URL
 const handleCardMove = (event) => {
   const card = event.currentTarget
 
@@ -76,19 +77,19 @@ const resetCard = (event) => {
         </p>
 
         <div class="hero__actions">
-          <a
-            href="#projects"
+          <RouterLink
+            :to="{ path: '/', hash: '#projects' }"
             class="hero__button hero__button--primary"
           >
             View My Work
-          </a>
+          </RouterLink>
 
-          <a
-            href="#contact"
+          <RouterLink
+            :to="{ path: '/', hash: '#contact' }"
             class="hero__button hero__button--secondary"
           >
             Let's Connect
-          </a>
+          </RouterLink>
         </div>
 
         <div class="hero__meta">
@@ -109,7 +110,7 @@ const resetCard = (event) => {
           </a>
 
           <a
-            href="/Angel_Leift_Ranola_CV_2026.pdf"
+            :href="`${baseUrl}Angel_Leift_Ranola_CV_2026.pdf`"
             target="_blank"
             rel="noopener noreferrer"
           >
