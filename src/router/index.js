@@ -5,6 +5,7 @@ import {
 
 import HomeView from '@/views/HomeView.vue'
 import BiobanksCaseStudy from '@/views/BiobanksCaseStudy.vue'
+import TranslatorCaseStudy from '@/views/TranslatorCaseStudy.vue'
 
 const routes = [
   {
@@ -16,7 +17,12 @@ const routes = [
     path: '/projects/up-biobanks',
     name: 'up-biobanks',
     component: BiobanksCaseStudy
-  }
+  },
+  {
+  path: '/projects/translator',
+  name: 'translator',
+  component: TranslatorCaseStudy
+}
 ]
 
 const router = createRouter({

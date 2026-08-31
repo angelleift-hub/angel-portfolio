@@ -213,13 +213,13 @@ onBeforeUnmount(() => {
           </div>
 
           <h3>
-            English-to-Bikol Partido Translation
+            English–Bikol Partido Browser Translator
           </h3>
 
           <p class="project-card__description">
-            An English-to-Bikol Partido machine translation research
-            project using a recurrent neural network and a custom-built
-            corpus for a selected regional dialect.
+            A bidirectional neural machine translation application built
+            from a custom parallel corpus and deployed for fully
+            client-side inference in the browser.
           </p>
 
           <div class="project-card__details">
@@ -229,24 +229,46 @@ onBeforeUnmount(() => {
               </span>
 
               <p>
-                Co-developed the corpus and translation model, worked with
-                language experts, and contributed to data preparation,
-                model training, and evaluation throughout the study.
+                Co-developed the corpus, trained and evaluated forward and
+                reverse Marian models, exported quantized ONNX models, and
+                integrated browser inference into a responsive Vue app.
               </p>
             </div>
           </div>
 
           <div class="project-card__tags">
             <span>Python</span>
-            <span>RNN</span>
+            <span>Marian</span>
             <span>NLP</span>
-            <span>Corpus Development</span>
-            <span>Machine Learning</span>
+            <span>ONNX</span>
+            <span>Transformers.js</span>
+            <span>Vue 3</span>
+          </div>
+
+          <div class="project-card__links">
+            <a
+              href="https://english-bikol-partido-vue.pages.dev/"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Project ↗
+            </a>
+
+            <RouterLink
+              to="/projects/translator"
+              class="
+                project-link
+                project-link--muted
+              "
+            >
+              Case Study →
+            </RouterLink>
           </div>
 
           <div class="project-card__status">
             <span></span>
-            Rebuild planned for portfolio demo
+            Working deployment · Continued model improvement planned
           </div>
         </article>
 
